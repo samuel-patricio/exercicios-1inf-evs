@@ -5,10 +5,10 @@ Link das Salas: <a href="https://meet.google.com/cbk-trzb-svk" target="_blank">S
 
 ## Link das Provas:
 
-| Disciplina | Prova 1 | Prova 2 |
-| --- | --- | --- |
+| Disciplina | Prova |
+| --- | --- |
 | Planejamento de Carreira | [Link](https://forms.gle/snk5S2c5KECQhhyJ7) |
-| Arq. e Manutenção de Computadores | [Link 1](https://docs.google.com/forms/d/e/1FAIpQLSdeahJxKUjQ3hGT6VA_itn-91MCu3wo1z1FDS9Ekn7sVlmd0A/viewform) |
+| Arq. e Manutenção de Computadores | [Link](https://docs.google.com/forms/d/e/1FAIpQLSdeahJxKUjQ3hGT6VA_itn-91MCu3wo1z1FDS9Ekn7sVlmd0A/viewform) |
 | Lógica de Programação | [Link](https://forms.gle/5ewb64dtSCmiAziV9) |
 | HTML & CSS | [Link](https://forms.gle/gmbaxcvAT1ia5k6B6) |
 
