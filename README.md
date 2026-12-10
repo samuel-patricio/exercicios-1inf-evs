@@ -7,10 +7,10 @@ Link das Salas: <a href="https://meet.google.com/cbk-trzb-svk" target="_blank">S
 
 | Disciplina | Prova 1 | Prova 2 |
 | --- | --- | --- |
-| Planejamento de Carreira | [Link 1](https://forms.gle/snk5S2c5KECQhhyJ7) | [Link 2](https://forms.gle/U7fDi4C3GznWbboh7) |
-| Arq. e Manutenção de Computadores | [Link 1](https://docs.google.com/forms/d/e/1FAIpQLSdeahJxKUjQ3hGT6VA_itn-91MCu3wo1z1FDS9Ekn7sVlmd0A/viewform) | [Link 2](https://docs.google.com/forms/d/e/1FAIpQLSeBANo8tqY-j5RgoxYE90vQhG6hmAmQCCedbVTks2zvP7rUHA/viewform) |
-| Lógica de Programação | [Link 1](https://forms.gle/QyvMCPGUbbCPf5KY7) | [Link 2](https://forms.gle/q5MUb5GdjSE6CsBMA) |
-| HTML & CSS | [Link 1](https://forms.gle/gmbaxcvAT1ia5k6B6) | [Link 2](https://forms.gle/Qcv1JuPErniPaDJLA) |
+| Planejamento de Carreira | [Link](https://forms.gle/snk5S2c5KECQhhyJ7) |
+| Arq. e Manutenção de Computadores | [Link 1](https://docs.google.com/forms/d/e/1FAIpQLSdeahJxKUjQ3hGT6VA_itn-91MCu3wo1z1FDS9Ekn7sVlmd0A/viewform) |
+| Lógica de Programação | [Link](https://forms.gle/5ewb64dtSCmiAziV9) |
+| HTML & CSS | [Link](https://forms.gle/gmbaxcvAT1ia5k6B6) |
 
 <a href="https://www.linkedin.com/company/github-brazil/posts?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3Bgx0HwK3EQGeTWfEMuqP5Uw%3D%3D">Certificação do Github Foundations</a>
 
